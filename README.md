@@ -1,2 +1,3 @@
 # my_first_console_utils
-всем здравствуйте я создаю свой публичный репозиторий для отслеживания и жизни в качестве примера решил выложить типо команды grep но своей 
+Hallo zusammen. Ich erstelle ein öffentliches Repository, um meine Projekte zu verwalten, und als erstes Beispiel habe ich beschlossen, meine eigene Version des `grep`-Befehls zu veröffentlichen.
+
